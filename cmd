@@ -2,6 +2,8 @@ extraire fichiers BigData (celene)
 xterm
 /tp/gdt/load_vm.save.sh
 open virtualbox -> debian-8.7.2
+hadoop_format
+ln -s /media/sf_home/BigData   .
 
 ~
 cd modulesfiles
@@ -64,4 +66,12 @@ hdfs dfs -cat test1/part*
 rm*.jar
 jmake WCountHaddop
 hadoop jar WCountHadoop.jar WCountHadoop gutenberg testé
+
+
+-----arbre-----------
+verifier le resultat
+hdfs dfs -cat  ArbresParEspece-out/p*
+hdfs dfs -cat  HauteurMoyenneEspece-out/p*
+
+
 
